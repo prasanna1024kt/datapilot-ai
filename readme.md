@@ -97,7 +97,7 @@ The diagrams below use the project's existing visual assets so readers can under
 
 ### Architecture
 
-![DataPilot AI Architecture](images/HLD_v1.gif)
+![DataPilot AI Architecture](images/architecture_v1.gif)
 
 
 ### Olist pipeline execution
